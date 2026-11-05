@@ -447,6 +447,7 @@
   .skip:focus{ top:8px; }
   :focus-visible{ outline:3px solid #332D27; outline-offset:2px; }
   .cta-btn:focus-visible, .swatch.option-tile.active:focus-visible{ outline-color:#332D27; box-shadow:0 0 0 2px #fff, 0 0 0 5px #332D27; }
+  .tool-btn[hidden]{ display:none; }
   .tray.closed{ visibility:hidden; transition:height .28s ease, opacity .2s ease, visibility 0s linear .28s; }
   .dock{ background:rgba(255,252,247,.88); }
   .swatch:not(.option-tile):not(.active) .chip{ box-shadow:0 0 0 1px #8C8173; }
@@ -529,6 +530,29 @@
         <button class="swatch" data-value="#E4DACE" data-label="Lasting White · 1555P"><span class="chip" style="background:#E4DACE"></span>Lasting White · 1555P</button>
       </div>
       </section>
+      <section class="cat" data-cat="colorTop" data-title="צבע עליון — המומלצים שלנו" data-sub="צבע החלק העליון של הקיר" data-short="צבע עליון">
+      <div class="swatches" data-group="colorTop">
+        <button class="swatch" data-value="#E8DCDC" data-label="Baby Blush · 0085P"><span class="chip" style="background:#E8DCDC"></span>Baby Blush · 0085P</button>
+        <button class="swatch active" data-value="#E9E0CF" data-label="Little Dove · IS 0006"><span class="chip" style="background:#E9E0CF"></span>Little Dove · IS 0006</button>
+        <button class="swatch" data-value="#F2EEE3" data-label="Cotton Touch · 0013P"><span class="chip" style="background:#F2EEE3"></span>Cotton Touch · 0013P</button>
+        <button class="swatch" data-value="#EADCDC" data-label="Moon Rose · 0092P"><span class="chip" style="background:#EADCDC"></span>Moon Rose · 0092P</button>
+        <button class="swatch" data-value="#D6D3CC" data-label="Last Rain · 1535P"><span class="chip" style="background:#D6D3CC"></span>Last Rain · 1535P</button>
+        <button class="swatch" data-value="#D8C7BF" data-label="Sweetest Silence · 0435P"><span class="chip" style="background:#D8C7BF"></span>Sweetest Silence · 0435P</button>
+        <button class="swatch" data-value="#BCAA96" data-label="Macadamia Brown · IS 0184"><span class="chip" style="background:#BCAA96"></span>Macadamia Brown · IS 0184</button>
+        <button class="swatch" data-value="#E0CFB5" data-label="Muslin Tint · IS 0287"><span class="chip" style="background:#E0CFB5"></span>Muslin Tint · IS 0287</button>
+        <button class="swatch" data-value="#E4D0CF" data-label="Rosy Cloud · 0148P"><span class="chip" style="background:#E4D0CF"></span>Rosy Cloud · 0148P</button>
+        <button class="swatch" data-value="#EBDCD9" data-label="Baked Alaska · 0106P"><span class="chip" style="background:#EBDCD9"></span>Baked Alaska · 0106P</button>
+        <button class="swatch" data-value="#D2CABF" data-label="Thorn · 1570P"><span class="chip" style="background:#D2CABF"></span>Thorn · 1570P</button>
+        <button class="swatch" data-value="#D8CBBA" data-label="Ivory Ridge · IS 0182"><span class="chip" style="background:#D8CBBA"></span>Ivory Ridge · IS 0182</button>
+        <button class="swatch" data-value="#D4DCE7" data-label="Blue Bliss · 1059P"><span class="chip" style="background:#D4DCE7"></span>Blue Bliss · 1059P</button>
+        <button class="swatch" data-value="#D9C5C6" data-label="White Kitten · 0197P"><span class="chip" style="background:#D9C5C6"></span>White Kitten · 0197P</button>
+        <button class="swatch" data-value="#E2D1C7" data-label="Pieces of Eight · 0400P"><span class="chip" style="background:#E2D1C7"></span>Pieces of Eight · 0400P</button>
+        <button class="swatch" data-value="#DED5C4" data-label="Eco Life · 1556P"><span class="chip" style="background:#DED5C4"></span>Eco Life · 1556P</button>
+        <button class="swatch" data-value="#CFC3B3" data-label="Timeless · 1557P"><span class="chip" style="background:#CFC3B3"></span>Timeless · 1557P</button>
+        <button class="swatch" data-value="#EEEBE4" data-label="Swan Lake · 0021P"><span class="chip" style="background:#EEEBE4"></span>Swan Lake · 0021P</button>
+        <button class="swatch" data-value="#E4DACE" data-label="Lasting White · 1555P"><span class="chip" style="background:#E4DACE"></span>Lasting White · 1555P</button>
+      </div>
+      </section>
       <section class="cat" data-cat="cornice" data-title="קרניז" data-sub="פס דקורטיבי בשליש התחתון של הקיר" data-short="קרניז">
       <div class="swatches" data-group="cornice">
         <button class="swatch option-tile" data-value="symmetric" data-label="סימטרי">
@@ -553,7 +577,7 @@
         </button>
       </div>
       </section>
-      <section class="cat" data-cat="colorZone" data-title="מיקום הצבע" data-sub="איזה חלק מהקיר צבוע ביחס לקרניז, השאר לבן" data-short="מיקום">
+      <section class="cat" data-cat="colorZone" data-title="מיקום הצבע" data-sub="איזה חלק מהקיר צבוע ביחס לקרניז, השאר לבן — או צבע נפרד למעלה ולמטה" data-short="מיקום">
       <div class="swatches" data-group="colorZone">
         <button class="swatch option-tile" data-value="top" data-label="שני שליש עליון">
           <span class="chip" style="background:linear-gradient(to bottom, #9C7B4F 0%, #9C7B4F 66%, #FFFFFF 66%, #FFFFFF 100%); border:1px solid #D8CDBB"></span>
@@ -562,6 +586,10 @@
         <button class="swatch option-tile active" data-value="bottom" data-label="שליש תחתון">
           <span class="chip" style="background:linear-gradient(to bottom, #FFFFFF 0%, #FFFFFF 66%, #9C7B4F 66%, #9C7B4F 100%); border:1px solid #D8CDBB"></span>
           שליש תחתון
+        </button>
+        <button class="swatch option-tile" data-value="both" data-label="למעלה + למטה">
+          <span class="chip" style="background:linear-gradient(to bottom, #9C7B4F 0%, #9C7B4F 66%, #C9B08A 66%, #C9B08A 100%); border:1px solid #D8CDBB"></span>
+          למעלה + למטה
         </button>
       </div>
       </section>
@@ -636,7 +664,7 @@
 
 <script>
 (function(){
-  const ICONS = {'color':`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.4 6 10.5A6 6 0 0 1 6 13.5C6 9.4 12 3 12 3z"/></svg>`,'cornice':`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M3 11h18"/><path d="M5 11v8M19 11v8" opacity=".5"/></svg>`,'wainscot':`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="15" rx="1.5"/><rect x="6" y="9" width="4" height="8"/><rect x="14" y="9" width="4" height="8"/></svg>`,'colorZone':`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 14h16"/></svg>`,'pattern':`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 4v16M14 4v16" /></svg>`,'sticker':`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.4 5 5.4.7-4 3.8 1 5.4L12 15.3 7.2 18l1-5.4-4-3.8 5.4-.7z"/></svg>`,'frameset':`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="1.5"/><circle cx="9" cy="10" r="1.6"/><path d="M5 18l5-5 3 3 3-3 3 3"/></svg>`};
+  const ICONS = {'color':`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.4 6 10.5A6 6 0 0 1 6 13.5C6 9.4 12 3 12 3z"/></svg>`,'cornice':`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M3 11h18"/><path d="M5 11v8M19 11v8" opacity=".5"/></svg>`,'wainscot':`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="15" rx="1.5"/><rect x="6" y="9" width="4" height="8"/><rect x="14" y="9" width="4" height="8"/></svg>`,'colorTop':`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.4 6 10.5A6 6 0 0 1 6 13.5C6 9.4 12 3 12 3z"/><path d="M4 21h16"/></svg>`,'colorZone':`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 14h16"/></svg>`,'pattern':`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 4v16M14 4v16" /></svg>`,'sticker':`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.4 5 5.4.7-4 3.8 1 5.4L12 15.3 7.2 18l1-5.4-4-3.8 5.4-.7z"/></svg>`,'frameset':`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="1.5"/><circle cx="9" cy="10" r="1.6"/><path d="M5 18l5-5 3 3 3-3 3 3"/></svg>`};
   const tray = document.getElementById('tray');
   const toolbar = document.getElementById('toolbar');
   const cats = Array.from(document.querySelectorAll('.cat'));
@@ -677,7 +705,7 @@
 
 
 <script>
-const state = { color:'#E8DCDC', colorLabel:'Baby Blush · 0085P', colorZone:'bottom', colorZoneLabel:'שליש תחתון', cornice:'asymmetric', corniceLabel:'אסימטרי', wainscot:'none', wainscotLabel:'ללא מסגרות', pattern:'solid', patternLabel:'צבע מלא', sticker:'branches', stickerLabel:'ענפי פרחים', frameset:'moon', framesetLabel:'ירח וכוכבים' };
+const state = { color:'#E8DCDC', colorLabel:'Baby Blush · 0085P', colorTop:'#E9E0CF', colorTopLabel:'Little Dove · IS 0006', colorZone:'bottom', colorZoneLabel:'שליש תחתון', cornice:'asymmetric', corniceLabel:'אסימטרי', wainscot:'none', wainscotLabel:'ללא מסגרות', pattern:'solid', patternLabel:'צבע מלא', sticker:'branches', stickerLabel:'ענפי פרחים', frameset:'moon', framesetLabel:'ירח וכוכבים' };
 
 document.querySelectorAll('.swatches').forEach(group=>{
   const key = group.dataset.group;
@@ -1423,8 +1451,9 @@ function render(){
   const svg = document.getElementById('room');
   const wallColor = boostSaturation(state.color, 0.20);
   const corniceY = 455;
-  const topTint = state.colorZone === 'bottom' ? null : wallColor;
-  const bottomTint = state.colorZone === 'bottom' ? wallColor : null;
+  const topColor = boostSaturation(state.colorTop, 0.20);
+  const topTint = state.colorZone === 'bottom' ? null : (state.colorZone === 'both' ? topColor : wallColor);
+  const bottomTint = state.colorZone === 'top' ? null : wallColor;
 
   function tintRect(x,y,w,h,color){
     if(!color) return '';
@@ -1469,7 +1498,7 @@ function render(){
 
     // The bottom zone may already be tinted this same color (colorZone === 'bottom') —
     // only add the fill here if that area isn't already painted, to avoid double multiply-darkening.
-    let out = state.colorZone === 'bottom' ? '' :
+    let out = state.colorZone !== 'top' ? '' :
       `<rect x="0" y="${railY}" width="600" height="${baseY-railY}" fill="${color}" opacity="0.55" style="mix-blend-mode:multiply"/>`;
     out += `<rect x="0" y="${railY}" width="600" height="6" fill="${dark}" opacity="0.5"/>`;
     for(let i=0; i<panelCount; i++){
@@ -1541,7 +1570,7 @@ function buildOrderUrl(){
     images: state.framesetLabel,
     stickers: state.stickerLabel,
     moldings: state.corniceLabel,
-    tamba: state.colorLabel
+    tamba: state.colorZone === 'both' ? ('עליון: ' + state.colorTopLabel + ' | תחתון: ' + state.colorLabel) : state.colorLabel
   });
   return 'https://wallart-builder-he.lovable.app?' + params.toString();
 }
@@ -1693,10 +1722,20 @@ render();
   const live = document.getElementById('a11yLive');
   let lastDesc = '';
   function describe(){
-    return 'הדמיית חדר ילדים: גוון ' + state.colorLabel + ', צבע ב' + state.colorZoneLabel + ', ' + state.patternLabel +
+    return 'הדמיית חדר ילדים: ' + (state.colorZone === 'both' ? 'צבע עליון ' + state.colorTopLabel + ', צבע תחתון ' + state.colorLabel : 'גוון ' + state.colorLabel + ', צבע ב' + state.colorZoneLabel) + ', ' + state.patternLabel +
       ', קרניז ' + state.corniceLabel + ', ' + state.wainscotLabel + ', מדבקות: ' + state.stickerLabel + ', תמונות: ' + state.framesetLabel;
   }
+  function syncTopTab(){
+    const both = state.colorZone === 'both';
+    const topBtn = document.querySelector('.tool-btn[data-cat="colorTop"]');
+    const mainBtn = document.querySelector('.tool-btn[data-cat="color"]');
+    if(topBtn) topBtn.hidden = !both;
+    const setName = (btn, name, cat) => { if(!btn) return; const sp = btn.querySelector('span'); if(sp) sp.textContent = name; const c = document.querySelector('.cat[data-cat="'+cat+'"]'); if(c) c.dataset.short = name; };
+    setName(mainBtn, both ? 'צבע תחתון' : 'גוון', 'color');
+    if(!both && topBtn && topBtn.classList.contains('active') && mainBtn) mainBtn.click();
+  }
   function sync(){
+    syncTopTab();
     document.querySelectorAll('.swatch').forEach(b => b.setAttribute('aria-pressed', b.classList.contains('active') ? 'true' : 'false'));
     document.querySelectorAll('.swatch .chip').forEach(c => c.setAttribute('aria-hidden','true'));
     const open = !document.getElementById('tray').classList.contains('closed');
